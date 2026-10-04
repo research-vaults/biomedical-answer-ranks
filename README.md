@@ -11,6 +11,8 @@ comparison from saved biomedical model outputs; it introduces no new voting rule
 
 ## Paper and findings
 
+**Accepted workshop version, 4 October 2026:** [AgenticLS 2026 final PDF](manuscript/workshop/AgenticLS2026/main.pdf), with [self-contained LaTeX](manuscript/workshop/AgenticLS2026/source/main.tex). This is separate from the research draft below: main pages1–9, references10–12, supplement13–38. PDF SHA256 `5f8c9a684d8232c6ed92cd7e33df4ab98f207cef6e9d2d2f21347b6443c79166`. Build in its `source/` directory with `latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex`. This named accepted version is not anonymous review material. Internal, unfinished development manuscripts and project review records are not part of this public release.
+
 **Manuscript:** 1 October 2026 research draft, not the accepted workshop-upload
 version. Scientific pages 1–9; references 10–12; supplement 13–38.
 **Artifact:** 2 October 2026 saved-output release. The checksum manifest binds
